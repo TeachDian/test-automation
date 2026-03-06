@@ -1,6 +1,5 @@
 # Test Automation (Standalone Submission)
 
-This is a standalone Next.js project for your qualification challenge.
 
 ## What it does
 
